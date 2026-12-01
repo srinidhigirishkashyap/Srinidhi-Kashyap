@@ -1,0 +1,128 @@
+import { ExperienceItem } from '../types';
+
+export const experienceData: ExperienceItem[] = [
+  {
+    id: 'team-hasiru-taskforce',
+    organisation: 'Team Hasiru',
+    role: 'Corporate Partnerships & Volunteer Taskforce Member',
+    period: 'August 2024 – Present',
+    location: 'Bengaluru, Karnataka, India',
+    status: 'Current Engagement',
+    overview:
+      'I actively support corporate outreach, CSR partnership coordination, stakeholder engagement, and volunteer taskforce operations for Team Hasiru. My involvement is centred on facilitating meaningful relationships between corporate organisations seeking sustainable community impact and our on-the-ground ecological and environmental programmes.',
+    myResponsibilities: [
+      'I conduct corporate outreach to connect with CSR leaders, corporate relations teams, and community engagement managers.',
+      'I support the preparation of CSR partnership pitches, alignment decks, and collaboration briefs tailored to corporate social responsibility mandates.',
+      'I assist in stakeholder coordination during corporate tree-planting, lake rejuvenation, and green canopy drives.',
+      'I coordinate taskforce volunteers, schedule on-site briefings, and facilitate communication between external partners and internal team leads.',
+      'I contribute to organisational development initiatives that streamline communication workflows and volunteer onboarding.',
+    ],
+    skillsDeveloped: [
+      'Corporate outreach',
+      'CSR partnerships',
+      'Stakeholder engagement',
+      'Partnership coordination',
+      'Sustainability initiatives',
+      'Volunteer engagement',
+      'Community initiatives',
+      'Organisational development',
+    ],
+    contributions: [
+      'Helped maintain active communication channels with multiple corporate teams exploring CSR collaboration in Bengaluru.',
+      'Facilitated volunteer mobilization and task allocation across high-impact sustainability drives.',
+      'Supported standardisation of corporate outreach templates and partnership alignment documents.',
+    ],
+    featuredInCloserLook: true,
+  },
+  {
+    id: 'trident-infosol',
+    organisation: 'Trident Infosol Pvt. Ltd.',
+    role: 'Sales and Marketing Intern',
+    period: 'January 2026 – May 2026',
+    location: 'Bengaluru, Karnataka, India',
+    status: 'Internship Completed',
+    overview:
+      'During my sales and marketing internship at Trident Infosol, I worked across branding, lead generation, digital marketing analytics, and market research within high-technology, aerospace, defence, and embedded systems domains. I gained hands-on exposure to how specialised B2B engineering solutions are positioned and marketed.',
+    myResponsibilities: [
+      'I supported B2B lead generation initiatives, identifying potential accounts and market segments for embedded computing and defence technologies.',
+      'I assisted with website analytics tracking, monitoring user journeys, and documenting traffic insights for digital marketing review.',
+      'I explored and applied modern search concepts including SEO (Search Engine Optimisation), AEO (Answer Engine Optimisation), and GEO (Generative Engine Optimisation).',
+      'I contributed to on-page and off-page optimisation evaluations to enhance search visibility for key solution areas.',
+      'I designed and developed marketing collateral, including corporate posters, technical product brochures, and promotional materials.',
+      'I conducted data mining and industry research to support strategic sales pipelines and account mapping.',
+    ],
+    skillsDeveloped: [
+      'Branding & positioning',
+      'B2B lead generation',
+      'Data mining & account research',
+      'Website analytics',
+      'SEO / AEO / GEO principles',
+      'On-page & off-page optimisation',
+      'Marketing collateral design',
+      'Strategic marketing initiatives',
+    ],
+    contributions: [
+      'Produced digital posters and promotional collateral for internal and external campaigns.',
+      'Compiled structured lead intelligence reports to assist the sales team in initial account outreach.',
+      'Synthesised website engagement metrics into clear, actionable summaries for the marketing desk.',
+    ],
+    featuredInCloserLook: true,
+  },
+  {
+    id: 'hitachi-systems',
+    organisation: 'Hitachi Systems India Pvt. Ltd.',
+    role: 'Business Development Intern',
+    period: 'June 2025 – July 2025',
+    location: 'Bengaluru, Karnataka, India',
+    status: 'Internship Completed',
+    overview:
+      'I interned with the Business Development team at Hitachi Systems India, gaining first-hand exposure to enterprise IT services, systems integration, and corporate business workflows. I observed how global technology solutions are structured, negotiated, and delivered to enterprise clients.',
+    myResponsibilities: [
+      'I supported business development workflows and learned standard enterprise IT sales cycles.',
+      'I observed client requirement mapping and the formulation of enterprise systems integration solutions.',
+      'I participated in interdepartmental coordination between sales, solution architecture, and delivery teams.',
+      'I researched market developments across cloud infrastructure, managed IT services, and enterprise security in India.',
+      'I documented meeting outcomes and maintained deal pipeline tracking sheets.',
+    ],
+    skillsDeveloped: [
+      'Enterprise business development',
+      'IT systems integration familiarity',
+      'Corporate communication',
+      'Interdepartmental coordination',
+      'Market research & deal tracking',
+      'Client relationship etiquette',
+    ],
+    contributions: [
+      'Assisted in structuring market research dossiers for prospective enterprise accounts.',
+      'Contributed to internal coordination routines ensuring timely updates between business development representatives.',
+    ],
+    featuredInCloserLook: false,
+  },
+  {
+    id: 'team-hasiru-intern',
+    organisation: 'Team Hasiru',
+    role: 'Social Intern',
+    period: 'June 2024 – July 2024',
+    location: 'Bengaluru, Karnataka, India',
+    status: 'Internship Completed',
+    overview:
+      'As my initial engagement with Team Hasiru, this social internship grounded me in on-ground environmental operations, community mobilisation, client communication, and social-sector negotiations. It laid the foundation for my subsequent transition into the Corporate Partnerships & Volunteer Taskforce.',
+    myResponsibilities: [
+      'I participated directly in sustainability campaigns and weekend environmental drives across Bengaluru.',
+      'I practised community stakeholder communication, engaging local residents and community partners.',
+      'I assisted with logistical coordination for field activities and volunteer gear management.',
+      'I contributed to social-impact documentation and activity reporting.',
+    ],
+    skillsDeveloped: [
+      'Client communication',
+      'Negotiation & community rapport',
+      'Organisational development',
+      'Sustainability initiatives',
+      'Field coordination',
+    ],
+    contributions: [
+      'Demonstrated high commitment to community outreach, leading to an invitation to join the permanent Corporate Partnerships Taskforce in August 2024.',
+    ],
+    featuredInCloserLook: false,
+  },
+];

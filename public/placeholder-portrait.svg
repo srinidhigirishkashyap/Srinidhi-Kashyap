@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="600" height="700">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#182330" />
+      <stop offset="50%" stop-color="#101820" />
+      <stop offset="100%" stop-color="#0A0F14" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6D7BD" />
+      <stop offset="50%" stop-color="#C5A46D" />
+      <stop offset="100%" stop-color="#9E804D" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#C5A46D" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#101820" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="700" rx="16" fill="url(#bgGrad)" />
+  <rect width="600" height="700" fill="url(#glow)" />
+
+  <!-- Elegant Inner Border -->
+  <rect x="24" y="24" width="552" height="652" rx="12" fill="none" stroke="url(#goldGrad)" stroke-width="1.5" stroke-opacity="0.4" />
+  <rect x="36" y="36" width="528" height="628" rx="8" fill="none" stroke="#C5A46D" stroke-width="0.75" stroke-opacity="0.2" />
+
+  <!-- Corner Flourishes -->
+  <path d="M 46 66 L 46 46 L 66 46" fill="none" stroke="#C5A46D" stroke-width="2" stroke-linecap="round" />
+  <path d="M 554 66 L 554 46 L 534 46" fill="none" stroke="#C5A46D" stroke-width="2" stroke-linecap="round" />
+  <path d="M 46 634 L 46 654 L 66 654" fill="none" stroke="#C5A46D" stroke-width="2" stroke-linecap="round" />
+  <path d="M 554 634 L 554 654 L 534 654" fill="none" stroke="#C5A46D" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Center Crest -->
+  <circle cx="300" cy="270" r="110" fill="#151F2A" stroke="url(#goldGrad)" stroke-width="2" />
+  <circle cx="300" cy="270" r="100" fill="none" stroke="#C5A46D" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="0.5" />
+
+  <!-- Monogram -->
+  <text x="300" y="295" font-family="'Playfair Display', Georgia, serif" font-size="72" font-weight="600" fill="url(#goldGrad)" text-anchor="middle" letter-spacing="2">SGK</text>
+
+  <!-- Title & Name -->
+  <text x="300" y="440" font-family="'Playfair Display', Georgia, serif" font-size="30" font-weight="600" fill="#F7F6F2" text-anchor="middle">Srinidhi Girish Kashyap</text>
+  <line x1="220" y1="465" x2="380" y2="465" stroke="#C5A46D" stroke-width="1" stroke-opacity="0.5" />
+  
+  <text x="300" y="500" font-family="'Inter', sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#C5A46D" text-anchor="middle" text-transform="uppercase">Marketing Strategy &amp; Business Development</text>
+  
+  <text x="300" y="540" font-family="'Inter', sans-serif" font-size="13" fill="#8C9BAE" text-anchor="middle">PES University • Bengaluru, India</text>
+  
+  <rect x="170" y="580" width="260" height="34" rx="17" fill="#151F2A" stroke="#C5A46D" stroke-width="1" stroke-opacity="0.4" />
+  <text x="300" y="602" font-family="'Inter', sans-serif" font-size="12" fill="#EAE7DE" text-anchor="middle">Official Portrait Slot (Replaceable)</text>
+</svg>
